@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakti - PROFIT TAX ACCOUNTING</title>
+<link rel="icon" href="Profit.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">PROFIT TAX ACCOUNTING</div>
+
+  <div class="right">
+    <div id="menu-toggle">☰</div>
+  </div>
+
+  <div class="dropdown" id="nav-menu">
+
+    <a href="index.html" 
+       data-sq="Ballina" 
+       data-en="Home">Ballina</a>
+
+    <a href="services.html" 
+       data-sq="Shërbimet" 
+       data-en="Services">Shërbimet</a>
+
+    <a href="about.html" 
+       data-sq="Rreth Nesh" 
+       data-en="About">Rreth Nesh</a>
+
+    <a href="team.html" 
+       data-sq="Ekipi" 
+       data-en="Team">Ekipi</a>
+
+    <a href="contact.html" 
+       data-sq="Kontakti" 
+       data-en="Contact">Kontakti</a>
+
+    <hr>
+
+    <button id="dark-toggle">🌙 Dark Mode</button>
+
+    <select id="lang-toggle">
+      <option value="sq">Shqip</option>
+      <option value="en">English</option>
+    </select>
+
+  </div>
+</header>
+
+<section class="page-hero">
+  <h1>Kontakti</h1>
+  <p>Na kontaktoni për çdo pyetje apo bashkëpunim</p>
+</section>
+
+<section class="contact">
+
+  <!-- LEFT SIDE -->
+  <div class="contact-info">
+    <h2>Na Gjeni</h2>
+
+    <p><strong>Adresa:</strong> Prishtinë, Kosovë</p>
+    <p><strong>Email:</strong> info@profit-tax.com</p>
+    <p><strong>Telefoni:</strong> +383 44 000 000</p>
+
+    <div class="working-hours">
+      <h3>Orari i Punës</h3>
+      <p>E Hënë - E Premte: 08:00 – 16:00</p>
+      <p>E Shtunë: 09:00 – 13:00</p>
+      <p>E Diel: Pushim</p>
+    </div>
+
+    <div class="map">
+      <iframe 
+        src="https://maps.google.com/maps?q=prishtine&t=&z=13&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="contact-form">
+    <h2>Dërgo Mesazh</h2>
+
+    <form id="contact-form">
+      <input type="text" placeholder="Emri juaj" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Subjekti">
+      <textarea placeholder="Mesazhi juaj" rows="5"></textarea>
+      <button class="btn">Dërgo</button>
+    </form>
+
+    <p id="success-msg">Mesazhi u dërgua me sukses!</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 PROFIT TAX ACCOUNTING</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
